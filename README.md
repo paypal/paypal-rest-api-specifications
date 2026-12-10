@@ -1,6 +1,6 @@
 # PayPal REST API Specifications
 
-This repository contains the specification files for [PayPal REST APIs](https://developer.paypal.com/api/rest/).
+Please visit [https://developer.paypal.com/api/rest/](https://developer.paypal.com/api/rest/) for latest, up-to-date API specification files & reference docs for PayPal REST APIs. Files in this repo may lag behind by few versions as this repository is not updated as frequently as [PayPal's Developer portal](https://developer.paypal.com/).
 
 You can try our REST APIs in Postman without a PayPal Developer account. Learn more in our [Postman guide](https://developer.paypal.com/api/rest/postman/).
 
